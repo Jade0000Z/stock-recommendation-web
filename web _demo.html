@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>今日股票推荐</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+    }
+    header {
+      background-color: #1a202c;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+      font-size: 1.5rem;
+    }
+    .container {
+      padding: 2rem;
+      max-width: 1000px;
+      margin: auto;
+      background-color: white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    }
+    h2 {
+      margin-top: 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+    th, td {
+      padding: 0.75rem;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      background-color: #edf2f7;
+    }
+    .buy {
+      color: green;
+      font-weight: bold;
+    }
+    .hold {
+      color: orange;
+      font-weight: bold;
+    }
+    .sell {
+      color: red;
+      font-weight: bold;
+    }
+    .risk {
+      background-color: #fff3cd;
+      border-left: 5px solid #ffeeba;
+      padding: 1rem;
+      margin-top: 2rem;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <header>📈 今日股票推荐</header>
+  <div class="container">
+    <h2>推荐列表</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>股票代码</th>
+          <th>当前价格</th>
+          <th>涨跌幅</th>
+          <th>评级</th>
+          <th>推荐理由</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>AAPL</td>
+          <td>$212.45</td>
+          <td style="color: green;">+2.31%</td>
+          <td class="buy">买入</td>
+          <td>新产品发布带动营收预期上涨</td>
+        </tr>
+        <tr>
+          <td>TSLA</td>
+          <td>$275.60</td>
+          <td style="color: red;">-1.25%</td>
+          <td class="hold">持有</td>
+          <td>产能数据平稳，短期波动</td>
+        </tr>
+        <tr>
+          <td>NVDA</td>
+          <td>$985.20</td>
+          <td style="color: green;">+3.85%</td>
+          <td class="buy">买入</td>
+          <td>AI芯片订单持续增长</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="risk">
+      ⚠️ 投资有风险，入市需谨慎。以上推荐仅供参考，不构成投资建议。
+    </div>
+  </div>
+</body>
+</html>
